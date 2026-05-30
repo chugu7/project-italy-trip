@@ -190,7 +190,8 @@ body {
         -webkit-backdrop-filter: blur(1px) !important; /* Safari-სთვის */
     }
 
-    .countdown-section {
-        margin-bottom: 25px;
-        padding: 15px 10px;
+        .countdown-section {
+            margin-bottom: 25px;
+            padding: 15px 10px;
+        }
     }
