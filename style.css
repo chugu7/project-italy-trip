@@ -13,7 +13,8 @@ body {
     /* საწყისი ფონი: იტალიის დროშის ნაზი გრადიენტი */
     background: linear-gradient(135deg, rgba(46, 204, 113, 0.70) 0%, rgba(255, 255, 255, 0.70) 50%, rgba(231, 76, 60, 0.70) 100%);
     background-size: cover;
-    background-position: center;
+    background-position: center center;
+    background-attachment: fixed;
     transition: background 0.6s ease-in-out;
     padding: 20px;
 }
@@ -149,5 +150,39 @@ body {
     border-color: #2ed573 !important;
     color: #1a1a1a !important; /* შავი ტექსტი თეთრ ფონზე უკეთ იკითხება */
     text-shadow: none !important;
+}
+
+/* მობილური მოწყობილობებისთვის (ეკრანის სიგანე 768px-ზე ნაკლები) */
+@media (max-width: 768px) {
+    .glass-container {
+        padding: 20px;
+        margin: 10px;
+    }
+
+    .calendar-wrapper {
+        gap: 30px; /* თვეებს შორის დაშორება მობილურზე */
+    }
+
+    .month-box {
+        min-width: 100%; /* თვეები დაჯდეს ერთმანეთის ქვეშ */
+    }
+
+    .days-grid {
+        row-gap: 10px;
+        column-gap: 5px;
+    }
+
+    .day {
+        font-size: 0.85rem; /* ცოტა დავაპატარაოთ რიცხვები */
+    }
+
+    #timer {
+        font-size: 1.2rem; /* ტაიმერიც ჩაეტიოს */
+        gap: 5px;
+    }
+    
+    #timer span {
+        padding: 4px 8px;
+    }
 }
 
